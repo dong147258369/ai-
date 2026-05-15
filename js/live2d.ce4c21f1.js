@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkjarvis_ui"]=self["webpackChunkjarvis_ui"]||[]).push([[955],{56284:(e,i,r)=>{r.r(i);var s=r(64890),c=r(65736);window.PIXI=s,c.c0.registerTicker(s.Ticker)}}]);
+//# sourceMappingURL=live2d.ce4c21f1.js.map
