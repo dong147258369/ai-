@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <link rel="icon" href="<%= BASE_URL %>favicon.ico">
     <title><%= htmlWebpackPlugin.options.title %></title>
+    <!-- 官方 Cubism 4 Core：须暴露 window.Live2DCubismCore（勿用 npm 的 live2dcubismcore 包） -->
+    <script src="<%= BASE_URL %>cubism/live2dcubismcore.min.js"></script>
   </head>
   <body>
     <noscript>
