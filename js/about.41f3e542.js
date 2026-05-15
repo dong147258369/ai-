@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkjarvis_ui"]=self["webpackChunkjarvis_ui"]||[]).push([[594],{71417:(s,u,t)=>{t.r(u),t.d(u,{default:()=>r});var a=function(){var s=this;s._self._c;return s._m(0)},i=[function(){var s=this,u=s._self._c;return u("div",{staticClass:"about"},[u("h1",[s._v("This is an about page")])])}],n=t(81656),e={},l=(0,n.A)(e,a,i,!1,null,null,null);const r=l.exports}}]);
+//# sourceMappingURL=about.41f3e542.js.map
